@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+int main() {
+    char initial;
+    int overdueDays;
+    float fineRate, totalFine;
+
+    /* Input values */
+    initial = 'R';
+    overdueDays = 5;
+    fineRate = 2.50;
+
+    totalFine = overdueDays * fineRate;
+
+    /* Formatted receipt */
+    printf("\t\t******** LIBRARY FINE RECEIPT ********\n\n");
+    printf("\tStudent Initial\t: %c\n", initial);
+    printf("\tOverdue Days\t: %d\n", overdueDays);
+    printf("\tFine per Day\t: Rs. %.2f\n", fineRate);
+    printf("\t------------------------------------\n");
+    printf("\tTotal Fine\t: Rs. %.2f\n", totalFine);
+    printf("\n\tPlease clear the fine at the counter.\n");
+
+    return 0;
+}

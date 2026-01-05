@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+int main() {
+    int A, B;
+
+    /* Input gift price and voucher value */
+    printf("Enter gift price (Rs): ");
+    scanf("%d", &A);
+
+    printf("Enter voucher value (Rs): ");
+    scanf("%d", &B);
+
+    /* Calculate remaining amount */
+    if (B >= A) {
+        printf("Rohan gets the gift for FREE!\n");
+        printf("Amount to pay: Rs. 0\n");
+    } else {
+        printf("Voucher used: Rs. %d\n", B);
+        printf("Amount to pay: Rs. %d\n", A - B);
+    }
+
+    return 0;
+}

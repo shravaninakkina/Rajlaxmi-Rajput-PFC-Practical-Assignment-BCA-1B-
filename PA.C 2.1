@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+int main() {
+    int A, B;
+
+    /* Input: morning and evening cloud count */
+    printf("Enter number of clouds in the morning: ");
+    scanf("%d", &A);
+
+    printf("Enter number of clouds in the evening: ");
+    scanf("%d", &B);
+
+    /* Condition to predict weather */
+    if (B >= 3 * A) {
+        printf("It will rain.\n");
+    } else {
+        printf("The weather will stay dry.\n");
+    }
+
+    return 0;
+}

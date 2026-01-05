@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int main() {
+    int n, m;
+    int sum = 0;
+
+    // Read input
+    scanf("%d %d", &n, &m);
+
+    // Calculate sum of multiples of n up to m
+    for (int i = n; i <= m; i += n) {
+        sum += i;
+    }
+
+    // Print result
+    printf("SUM = %d", sum);
+
+    return 0;
+}

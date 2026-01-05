@@ -1,0 +1,32 @@
+#include <stdio.h>
+
+int main() {
+    int level;
+
+    /* Input level */
+    printf("Enter the level completed: ");
+    scanf("%d", &level);
+
+    /* Decide reward points */
+    switch (level) {
+        case 1:
+            printf("Reward Points: 10\n");
+            break;
+        case 2:
+            printf("Reward Points: 20\n");
+            break;
+        case 3:
+            printf("Reward Points: 30\n");
+            break;
+        case 4:
+            printf("Reward Points: 40\n");
+            break;
+        case 5:
+            printf("Reward Points: 50\n");
+            break;
+        default:
+            printf("Invalid Level!\n");
+    }
+
+    return 0;
+}

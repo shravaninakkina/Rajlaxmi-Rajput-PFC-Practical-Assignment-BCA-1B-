@@ -1,0 +1,39 @@
+#include <stdio.h>
+
+int main() {
+    float fortune = 123.456789;
+
+    printf("******** CHEF NUMERICO'S FLOATING FORTUNE SHOW ********\n\n");
+
+    /* Default display */
+    printf("1. Default %%f:\n");
+    printf("   %f\n\n", fortune);
+
+    /* Precision control */
+    printf("2. Precision control:\n");
+    printf("   %.1f  (1 decimal place)\n", fortune);
+    printf("   %.2f  (2 decimal places)\n", fortune);
+    printf("   %.4f  (4 decimal places)\n\n", fortune);
+
+    /* Width control */
+    printf("3. Width control:\n");
+    printf("   %10.2f  (width 10, 2 decimals)\n", fortune);
+    printf("   %8.1f   (width 8, 1 decimal)\n\n", fortune);
+
+    /* Left alignment */
+    printf("4. Left alignment:\n");
+    printf("   %-10.2f<- left aligned\n\n", fortune);
+
+    /* Zero padding */
+    printf("5. Zero padding:\n");
+    printf("   %010.2f  (padded with zeros)\n\n", fortune);
+
+    /* Large and small values */
+    printf("6. Different fortunes:\n");
+    printf("   %.3f  (small fortune)\n", 3.14159);
+    printf("   %.2f  (big fortune)\n", 98765.4321);
+
+    printf("\n******** THE FUTURE IS PRECISE! ********\n");
+
+    return 0;
+}
